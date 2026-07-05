@@ -1,0 +1,9 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+.env
+<<<<<<< HEAD
+.venv/
+
+=======
+tex_1.txt
+word_1.docx
+>>>>>>> 016cc4b35bb979adb2638054cff8bcfe65829c8e
